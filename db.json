@@ -1,0 +1,44 @@
+{
+  "patients": [
+    {
+      "fullname": "malu",
+      "patientid": "698",
+      "phn": "98562365",
+      "payment": "offline",
+      "doctor": "ortho",
+      "id": 1
+    },
+    {
+      "fullname": "chinnu",
+      "patientid": "78",
+      "phn": "9878542152",
+      "payment": "offline",
+      "doctor": "ortho",
+      "id": 4
+    },
+    {
+      "fullname": "akku",
+      "patientid": "78",
+      "phn": "987452989",
+      "payment": "online",
+      "doctor": "dentist",
+      "id": 5
+    },
+    {
+      "fullname": "lal",
+      "patientid": "778",
+      "phn": "784512587",
+      "payment": "online",
+      "doctor": "dentist",
+      "id": 6
+    },
+    {
+      "fullname": "divya",
+      "patientid": "897",
+      "phn": "545412521",
+      "payment": "online",
+      "doctor": "ortho",
+      "id": 7
+    }
+  ]
+}
